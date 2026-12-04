@@ -9,7 +9,7 @@ and a free test for you.
 - **Remote MCP server:** `https://app.telmian.com/mcp` (Streamable HTTP)
 - **Sign-in:** from the browser (OAuth). There is no API key in your config files.
 - **Free sandbox:** SMS are simulated, no card needed.
-- **Real SMS:** €0.05 per SMS to mobile numbers in 44 European countries, prepaid from €5, no monthly fee.
+- **Real SMS:** €0.05 per SMS to mobile numbers across Europe ([country list](https://telmian.com/pricing/)), prepaid from €5, no monthly fee.
 - **Nothing to run yourself:** Telmian sends from its own European numbers. No phone, no SIM, no gateway app.
 
 Website: [telmian.com](https://telmian.com) · Guides: [telmian.com/guides](https://telmian.com/guides/) ·
